@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bono Exclusivo Ganamos.net</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --neon-purple: #bd00ff; 
+            --text-white: #ffffff;
+            --green-btn: #25d366; 
+            --green-text: #2ecc71;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            /* FONDO CON EL GIF SOLICITADO */
+            background-image: linear-gradient(rgba(2, 11, 22, 0.8), rgba(2, 11, 22, 0.8)), 
+                              url('https://www.ganamos.net/img/src/modules/SlotsRoot/providersData/Popokgaming/img/GanamosClover.gif');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            
+            color: var(--text-white);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* --- ANIMACIONES --- */
+        @keyframes neonPulse {
+            0% { text-shadow: 0 0 10px var(--neon-purple), 0 0 20px var(--neon-purple); opacity: 0.9; }
+            100% { text-shadow: 0 0 20px var(--neon-purple), 0 0 50px var(--neon-purple), 0 0 80px var(--neon-purple); opacity: 1; }
+        }
+
+        @keyframes buttonHeartbeat {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* --- LOGO CONTENEDOR --- */
+        .brand-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        /* CAMBIO AQUI: AUMENTADO DE 80px A 180px */
+        .small-logo {
+            width: 180px; 
+            height: auto;
+            margin-bottom: 15px;
+            filter: drop-shadow(0 0 15px rgba(189, 0, 255, 0.6));
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-text {
+            color: var(--neon-purple);
+            animation: neonPulse 1.5s infinite alternate; 
+        }
+
+        /* --- CONTENIDO --- */
+        .subtitle {
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            font-size: 2.8rem;
+            line-height: 1;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .huge-number {
+            font-size: 8.5rem;
+            font-weight: 900;
+            line-height: 0.9;
+            color: var(--neon-purple);
+            margin: 10px 0;
+            display: block;
+            animation: neonPulse 1s infinite alternate ease-in-out;
+        }
+
+        .sub-highlight {
+            color: var(--green-text);
+            font-size: 1.4rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin: 15px 0 20px 0;
+        }
+
+        .instruction {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            backdrop-filter: blur(8px);
+        }
+
+        /* --- INPUTS Y BOTONES --- */
+        .input-container {
+            width: 100%;
+            max-width: 350px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 2px solid var(--neon-purple);
+            border-radius: 50px;
+            color: white;
+            font-size: 1rem;
+            text-align: center;
+            outline: none;
+            backdrop-filter: blur(5px);
+        }
+
+        .cta-button {
+            background: linear-gradient(90deg, #25d366 0%, #128c7e 100%);
+            color: white;
+            padding: 18px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border: none;
+            cursor: pointer;
+            animation: buttonHeartbeat 2s infinite;
+        }
+
+        .cta-button:hover {
+            animation-play-state: paused;
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            .huge-number { font-size: 6.5rem; }
+            .main-title { font-size: 2rem; }
+            /* CAMBIO AQUI: AUMENTADO DE 60px A 120px EN MOVIL */
+            .small-logo { width: 120px; } 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="brand-container">
+        <img src="https://ganamosbiz.shop/logoganamos.png" alt="Logo Ganamos" class="small-logo">
+        <div class="logo">
+            <i class="fas fa-spade"></i> 
+            <span class="logo-text">GANAMOS.NET</span>
+        </div>
+    </div>
+
+    <p class="subtitle">ACCESO VIP EXCLUSIVO</p>
+    
+    <div class="content">
+        <h2 class="main-title">BONO DEL</h2>
+        <span class="huge-number">20%</span>
+        <h2 class="main-title">EN TU CARGA</h2>
+    </div>
+
+    <h3 class="sub-highlight">RETIROS SIN LÍMITES</h3>
+
+    <p class="instruction">ESCRIBINOS APRETANDO EL BOTÓN DE ABAJO</p>
+
+    <div class="input-container">
+        <input type="text" id="userName" placeholder="Ingresa tu nombre">
+        
+        <button onclick="enviarWhatsApp()" class="cta-button">
+            <i class="fab fa-whatsapp" style="font-size: 1.5rem;"></i>
+            OBTENER MI BONO AHORA
+        </button>
+    </div>
+
+    <script>
+        function enviarWhatsApp() {
+            const telefono = "5493883336717";
+            const nombre = document.getElementById('userName').value;
+            let mensaje = (nombre && nombre.trim() !== "") 
+                ? `Hola, soy ${nombre}. Vengo de la web GANAMOS.NET y quiero obtener mi bono del 20% y acceso VIP.`
+                : "Hola, quiero obtener mi bono del 20% y acceso VIP.";
+
+            const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+</html>
